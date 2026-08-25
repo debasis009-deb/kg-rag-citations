@@ -1,0 +1,9 @@
+# Knowledge Graph RAG with Verifiable Citations
+# Repo-faithful stack: Streamlit UI + Ollama (local LLM) + Neo4j (graph DB)
+# Reference: https://github.com/Shubhamsaboo/awesome-llm-apps/tree/main/rag_tutorials/knowledge_graph_rag_citations
+
+streamlit>=1.28.0
+ollama>=0.1.0
+neo4j>=5.0.0
+python-dotenv>=1.0.0
+pymupdf>=1.24.0        # Phase 4 extension: real PDF ingestion

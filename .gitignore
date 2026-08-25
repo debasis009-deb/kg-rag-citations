@@ -1,0 +1,17 @@
+# Environment & secrets
+.env
+venv/
+
+# Neo4j Community installation (large, downloaded at setup)
+neo4j/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+docs/
+*.pdf
